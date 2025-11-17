@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "Node16",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "./dist",
+    "moduleResolution": "node16",
+    "ignoreDeprecations": "6.0",
+  
+    "types": [
+      "allure-playwright"
+    ],
+    "rootDir": "./"
+  },
+  "include": [
+    "tests/**/*.ts",
+    "utils/**/*.ts"
+  ]
+}

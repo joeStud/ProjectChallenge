@@ -1,0 +1,337 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "validar-páginas-de-wikipedia-de-pokémon;validar-título-e-ilustrador-de-la-página-de-wikipedia",
+        "keyword": "Scenario Outline",
+        "line": 15,
+        "name": "Validar título e ilustrador de la página de Wikipedia",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 596790
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 94999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "el usuario abre el navegador",
+            "match": {
+              "location": "tests/web-tests/step-definitions/pokemonWikipedia.steps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 136225250
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "navega a la pagina de Wikipedia del Pokemon \"Pikachu\"",
+            "match": {
+              "location": "tests/web-tests/step-definitions/pokemonWikipedia.steps.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1120425167
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "el titulo de la página debe contener \"Pikachu\"",
+            "match": {
+              "location": "tests/web-tests/step-definitions/pokemonWikipedia.steps.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3572833
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "el usuario loguea el autor del dibujo",
+            "match": {
+              "location": "tests/web-tests/step-definitions/pokemonWikipedia.steps.ts:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 20115625
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "el usuario descarga la imagen",
+            "match": {
+              "location": "tests/web-tests/step-definitions/pokemonWikipedia.steps.ts:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 322353416
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 32637083
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 381875
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "validar-páginas-de-wikipedia-de-pokémon;validar-título-e-ilustrador-de-la-página-de-wikipedia",
+        "keyword": "Scenario Outline",
+        "line": 16,
+        "name": "Validar título e ilustrador de la página de Wikipedia",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 90458
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 35249
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "el usuario abre el navegador",
+            "match": {
+              "location": "tests/web-tests/step-definitions/pokemonWikipedia.steps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 138562457
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "navega a la pagina de Wikipedia del Pokemon \"Bulbasaur\"",
+            "match": {
+              "location": "tests/web-tests/step-definitions/pokemonWikipedia.steps.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1040016708
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "el titulo de la página debe contener \"Bulbasaur\"",
+            "match": {
+              "location": "tests/web-tests/step-definitions/pokemonWikipedia.steps.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3223999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "el usuario loguea el autor del dibujo",
+            "match": {
+              "location": "tests/web-tests/step-definitions/pokemonWikipedia.steps.ts:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18697916
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "el usuario descarga la imagen",
+            "match": {
+              "location": "tests/web-tests/step-definitions/pokemonWikipedia.steps.ts:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 93393125
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 17136124
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 89500
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "validar-páginas-de-wikipedia-de-pokémon;validar-título-e-ilustrador-de-la-página-de-wikipedia",
+        "keyword": "Scenario Outline",
+        "line": 17,
+        "name": "Validar título e ilustrador de la página de Wikipedia",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 34791
+            }
+          },
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 45707
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "el usuario abre el navegador",
+            "match": {
+              "location": "tests/web-tests/step-definitions/pokemonWikipedia.steps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 129971583
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "navega a la pagina de Wikipedia del Pokemon \"Snorlax\"",
+            "match": {
+              "location": "tests/web-tests/step-definitions/pokemonWikipedia.steps.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1066660750
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "el titulo de la página debe contener \"Snorlax\"",
+            "match": {
+              "location": "tests/web-tests/step-definitions/pokemonWikipedia.steps.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3034334
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "el usuario loguea el autor del dibujo",
+            "match": {
+              "location": "tests/web-tests/step-definitions/pokemonWikipedia.steps.ts:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17991333
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "el usuario descarga la imagen",
+            "match": {
+              "location": "tests/web-tests/step-definitions/pokemonWikipedia.steps.ts:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 92951833
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 17615915
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 73582
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "validar-páginas-de-wikipedia-de-pokémon",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Validar páginas de Wikipedia de Pokémon",
+    "tags": [],
+    "uri": "tests/web-tests/features/pokemonWikipedia.feature"
+  }
+]
